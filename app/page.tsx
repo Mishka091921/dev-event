@@ -1,12 +1,12 @@
+import { events } from "@/lib/constants";
 import EventCard from "./components/EventCard";
 import ExploreBTN from "./components/ExploreBTN";
-import { events } from "@/lib/constants";
 
 export default function Home() {
   return (
     <section>
       <h1 className="text-center">
-        The Hub for Every Dev <br /> Eveny You Can't Miss
+        The Hub for Every Dev <br /> Eveny You Can&apos;t Miss
       </h1>
       <p className="text-center mt-5">
         Hackathons,Meetups, and Conferences, All in One PLace
